@@ -1,0 +1,113 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:mailx:mailx:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "openssl-devel"
+    ],
+    "Provides": [
+      "nail = 12.5-1"
+    ],
+    "Requires": [
+      "sendmail"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/mailx@12.5-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "37bc434600d538ebc1bd82593ca2ef7b2d520f36165d5d08fe5246e667e2ba5a",
+  "metadata_format": 2,
+  "package_dir": "mailx",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/mailx.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "heirloom-mailx_12.5.orig.tar.gz",
+        "gost12": "8a7ace41f157d04ddf238815ee9cd7d763693849dc671e1e110db0621e9b9ef1",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "heirloom-mailx_12.5.orig.tar.gz",
+        "remote_url": "https://anduin.linuxfromscratch.org/BLFS/mailx/heirloom-mailx_12.5.orig.tar.gz",
+        "sha256": "015ba4209135867f37a0245d22235a392b8bbed956913286b887c2e2a9a421ad",
+        "size": 324085,
+        "token": "https://anduin.linuxfromscratch.org/BLFS/mailx/heirloom-mailx_12.5.orig.tar.gz",
+        "wanted": "heirloom-mailx_12.5.orig.tar.gz"
+      },
+      {
+        "dst_name": "heirloom-mailx-12.5-fixes-1.patch",
+        "gost12": "eb44b1affa10fc755096f17d2c1356a3483da47936e0600eeb0c5ddcc5d1119b",
+        "index": 0,
+        "kind": "Patch",
+        "pool_path": "heirloom-mailx-12.5-fixes-1.patch",
+        "remote_url": "https://www.linuxfromscratch.org/patches/blfs/12.2/heirloom-mailx-12.5-fixes-1.patch",
+        "sha256": "6c21fba61cbc9c626e4557a2460586ef3a302affaf81540666905d855674b7f1",
+        "size": 6609,
+        "token": "https://www.linuxfromscratch.org/patches/blfs/12.2/heirloom-mailx-12.5-fixes-1.patch",
+        "wanted": "heirloom-mailx-12.5-fixes-1.patch"
+      }
+    ],
+    "patches_total": 1,
+    "sources_total": 1,
+    "total": 2
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "12.5-1",
+    "gost12": "70fffab6c00bda7e178a5b018ae6fe23a99b5e4820e56bc450d528b3543b0796",
+    "license": "BSD-4-Clause AND MPL-1.1",
+    "name_tag": "mailx",
+    "preprocessed_sha256": "7bce15ddb6346ab28c5d38bd5d81e6e7d593b83f39be2dafb07bea7d5132b203",
+    "release": "1",
+    "sha256": "fa47c0638714464675f50cba4aa1404604ea1c7733e44a03c658852b6f49fe2a",
+    "summary": "Utility for sending and reading email from the command line",
+    "url": "https://www.linuxfromscratch.org/blfs/view/12.2-systemd/basicnet/mailx.html",
+    "version": "12.5"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "anduin.linuxfromscratch.org",
+      "www.linuxfromscratch.org"
+    ]
+  }
+}

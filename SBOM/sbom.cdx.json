@@ -1,0 +1,146 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.linuxfromscratch.org/blfs/view/12.2-systemd/basicnet/mailx.html"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-4-Clause AND MPL-1.1"
+          }
+        }
+      ],
+      "name": "mailx",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "mailx"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "12.5-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "fa47c0638714464675f50cba4aa1404604ea1c7733e44a03c658852b6f49fe2a"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "37bc434600d538ebc1bd82593ca2ef7b2d520f36165d5d08fe5246e667e2ba5a"
+        }
+      ],
+      "purl": "pkg:rpm/mailx@12.5-1",
+      "type": "library",
+      "version": "12.5-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "015ba4209135867f37a0245d22235a392b8bbed956913286b887c2e2a9a421ad"
+        }
+      ],
+      "name": "heirloom-mailx_12.5.orig.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://anduin.linuxfromscratch.org/BLFS/mailx/heirloom-mailx_12.5.orig.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "heirloom-mailx_12.5.orig.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6c21fba61cbc9c626e4557a2460586ef3a302affaf81540666905d855674b7f1"
+        }
+      ],
+      "name": "heirloom-mailx-12.5-fixes-1.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://www.linuxfromscratch.org/patches/blfs/12.2/heirloom-mailx-12.5-fixes-1.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "heirloom-mailx-12.5-fixes-1.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.linuxfromscratch.org/blfs/view/12.2-systemd/basicnet/mailx.html"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-4-Clause AND MPL-1.1"
+          }
+        }
+      ],
+      "name": "mailx",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "mailx"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "12.5-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "fa47c0638714464675f50cba4aa1404604ea1c7733e44a03c658852b6f49fe2a"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "37bc434600d538ebc1bd82593ca2ef7b2d520f36165d5d08fe5246e667e2ba5a"
+        }
+      ],
+      "purl": "pkg:rpm/mailx@12.5-1",
+      "type": "library",
+      "version": "12.5-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

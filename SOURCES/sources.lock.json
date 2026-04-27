@@ -1,0 +1,54 @@
+{
+  "counts": {
+    "patches": 1,
+    "sources": 1,
+    "total": 2
+  },
+  "items": [
+    {
+      "dst_name": "heirloom-mailx_12.5.orig.tar.gz",
+      "gost12": "8a7ace41f157d04ddf238815ee9cd7d763693849dc671e1e110db0621e9b9ef1",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "heirloom-mailx_12.5.orig.tar.gz",
+      "remote_url": "https://anduin.linuxfromscratch.org/BLFS/mailx/heirloom-mailx_12.5.orig.tar.gz",
+      "sha256": "015ba4209135867f37a0245d22235a392b8bbed956913286b887c2e2a9a421ad",
+      "size": 324085,
+      "token": "https://anduin.linuxfromscratch.org/BLFS/mailx/heirloom-mailx_12.5.orig.tar.gz",
+      "wanted": "heirloom-mailx_12.5.orig.tar.gz"
+    },
+    {
+      "dst_name": "heirloom-mailx-12.5-fixes-1.patch",
+      "gost12": "eb44b1affa10fc755096f17d2c1356a3483da47936e0600eeb0c5ddcc5d1119b",
+      "index": 0,
+      "kind": "Patch",
+      "pool_path": "heirloom-mailx-12.5-fixes-1.patch",
+      "remote_url": "https://www.linuxfromscratch.org/patches/blfs/12.2/heirloom-mailx-12.5-fixes-1.patch",
+      "sha256": "6c21fba61cbc9c626e4557a2460586ef3a302affaf81540666905d855674b7f1",
+      "size": 6609,
+      "token": "https://www.linuxfromscratch.org/patches/blfs/12.2/heirloom-mailx-12.5-fixes-1.patch",
+      "wanted": "heirloom-mailx-12.5-fixes-1.patch"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "mailx",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "12.5-1",
+    "name": "mailx",
+    "release": "1",
+    "version": "12.5"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "mailx.spec",
+    "gost12": "70fffab6c00bda7e178a5b018ae6fe23a99b5e4820e56bc450d528b3543b0796",
+    "preprocessed_sha256": "7bce15ddb6346ab28c5d38bd5d81e6e7d593b83f39be2dafb07bea7d5132b203",
+    "sha256": "fa47c0638714464675f50cba4aa1404604ea1c7733e44a03c658852b6f49fe2a"
+  }
+}
